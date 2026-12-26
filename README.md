@@ -1,3 +1,11 @@
+# 寿司郎 · 从等位到开餐
+
+[所有网站与游戏](https://sereinrann.github.io/7025C/projects/) · [等位俱乐部](https://sereinrann.github.io/7025C/)
+
+本仓库保留 [WNaomi4E/7025C](https://github.com/WNaomi4E/7025C) 团队项目及提交记录。根目录是原等位平台，打开 `projects/index.html` 可进入合集。收录[品牌站](https://github.com/sereinrann/sereinrann.github.io/tree/main/sushiro)、[三消](https://github.com/sereinrann/sushi-stack)、[课程游戏](https://github.com/sereinrann/Ctrl-AI.MSMK7025C.github.io)与黄埔晚市。仅用于课程作品展示，品牌和素材权利归原权利人所有。
+
+---
+
 # 壽司郎等位互動平台 · Sushiro Waiting Club
 
 香港壽司郎（SUSHIRO Hong Kong）的**等位互動 Web 平台**互動示範：取號、等位進度、叫號提醒，配合 9 款原版小遊戲、Sushi Coins 積分、排行榜與壽司圖鑑。
